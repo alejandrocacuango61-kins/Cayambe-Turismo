@@ -1,0 +1,450 @@
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f4f4;
+}
+
+/* MENU */
+
+.menu{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#1e3d59;
+padding:15px 40px;
+}
+
+.logo{
+color:white;
+}
+
+.menu ul{
+display:flex;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+.menu li{
+margin-left:20px;
+}
+
+.menu a{
+text-decoration:none;
+color:white;
+font-size:18px;
+}
+
+.menu a:hover{
+color:#f9a826;
+}
+
+/* ===================== */
+/* INICIO */
+/* ===================== */
+
+.inicio{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+url("Imagenes/Volcan Cayambe.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+.Inicio_text{
+max-width:700px;
+background:rgba(0,0,0,0.35);
+padding:40px;
+border-radius:12px;
+backdrop-filter:blur(5px);
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+}
+
+.Inicio_text h1{
+font-size:50px;
+margin-bottom:20px;
+letter-spacing:1px;
+}
+
+.Inicio_text p{
+font-size:18px;
+line-height:1.6;
+}
+
+/* ===================== */
+/* ZONAS TURISTICAS */
+/* ===================== */
+
+.zonas {
+  padding: 80px 40px;
+  background: url("Imagenes/Cascada\ cariacu.jpg") no-repeat center center;
+  background-size: cover;
+  color: #fff; /* Texto en blanco para que contraste */
+  position: relative;
+}
+
+/* Opcional: agregar overlay semitransparente directamente */
+.zonas::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* oscurece un poco la imagen */
+  z-index: 0;
+}
+
+.zonas h1 {
+  font-size: 42px;
+  margin-bottom: 50px;
+  color: #fff;
+  text-align: center;
+  position: relative;
+  z-index: 1; /* que quede encima del overlay */
+}
+
+/* GRID DE TARJETAS */
+.contenedor-zonas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 35px;
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  z-index: 1; /* tarjetas encima del overlay */
+}
+
+/* TARJETAS */
+.zona {
+  background: rgba(255, 255, 255, 0.607); /* blanco semitransparente para ver el fondo */
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.zona:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* IMAGEN */
+.zona img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+/* TITULO */
+.zona h3 {
+  margin: 15px 0;
+  color: #1e3d59;
+  text-align: center;
+  font-size: 22px;
+}
+
+/* TEXTO */
+.zona p {
+  padding: 0 20px 25px 20px;
+  font-size: 20px;
+  line-height: 1.6;
+  color: #444;
+  text-align: justify;
+}
+
+/* NOSOTROS */
+
+.nosotros{
+padding:90px 20px;
+background:linear-gradient(rgba(0,0,0,0.55),rgba(0,0,0,0.55)),
+url("Imagenes/Portada.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+text-align:center;
+color:white;
+}
+
+/* TITULO */
+
+.nosotros h2{
+font-size:40px;
+margin-bottom:25px;
+letter-spacing:1px;
+}
+
+/* TEXTO INTRO */
+
+.intro-nosotros{
+max-width:750px;
+margin:auto;
+font-size:20px;
+margin-bottom:50px;
+line-height:1.6;
+color:#f0f0f0;
+}
+
+/* CONTENEDOR TARJETAS */
+
+.contenedor-nosotros{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+}
+
+/* TARJETAS */
+
+.tarjeta-nosotros{
+background:rgba(255,255,255,0.2);
+padding:35px;
+border-radius:12px;
+width:320px;
+backdrop-filter:blur(8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+transition:all 0.3s ease;
+}
+
+/* EFECTO HOVER */
+
+.tarjeta-nosotros:hover{
+transform:translateY(-10px) scale(1.03);
+box-shadow:0 15px 35px rgba(0,0,0,0.6);
+}
+
+/* TITULOS TARJETAS */
+
+.tarjeta-nosotros h3{
+margin-bottom:15px;
+font-size:24px;
+color:#ffffff;
+}
+
+/* TEXTO TARJETAS */
+
+.tarjeta-nosotros p{
+font-size:20px;
+line-height:1.6;
+color:#f5f5f5;
+}
+
+/* CONTACTO */
+
+.contacto{
+padding:80px 20px;
+background:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+url("Imagenes/Cayambe\ Ecuador.jpg");
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+text-align:center;
+color:white;
+}
+
+.contacto h2{
+font-size:40px;
+margin-bottom:50px;
+letter-spacing:1px;
+}
+
+/* CONTENEDOR */
+
+.contenedor-contacto{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+max-width:1000px;
+margin:auto;
+}
+
+/* INFORMACIÓN */
+
+.info-contacto{
+background:rgba(255,255,255,0.15);
+padding:30px;
+border-radius:12px;
+width:350px;
+backdrop-filter:blur(6px);
+box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+
+.info-contacto h3{
+margin-bottom:15px;
+font-size:22px;
+}
+
+.info-contacto p{
+margin:10px 0;
+font-size:16px;
+}
+
+/* REDES */
+
+.redes a{
+display:inline-block;
+margin:10px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+padding:8px 14px;
+border-radius:6px;
+background:#1e3d59;
+transition:0.3s;
+}
+
+.redes a:hover{
+background:#f9a826;
+color:black;
+transform:scale(1.05);
+}
+
+/* FORMULARIO */
+
+.formulario-contacto{
+background:rgba(255,255,255,0.2);
+padding:35px;
+border-radius:12px;
+width:420px;
+backdrop-filter:blur(8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+.formulario-contacto form{
+display:flex;
+flex-direction:column;
+}
+
+.formulario-contacto input,
+.formulario-contacto textarea{
+margin:10px 0;
+padding:12px;
+border-radius:6px;
+border:none;
+outline:none;
+font-size:15px;
+}
+
+.formulario-contacto textarea{
+height:130px;
+resize:none;
+}
+
+.formulario-contacto button{
+margin-top:15px;
+padding:14px;
+border:none;
+background:#1e3d59;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.formulario-contacto button:hover{
+background:#f9a826;
+color:black;
+transform:scale(1.03);
+}
+
+/* FOOTER */
+
+.footer{
+  background:#1e3d59;
+  color:#fff;
+  font-family:Arial, sans-serif;
+}
+
+.footer a{
+  color:#fff;
+  text-decoration:none;
+}
+
+.footer a:hover{
+  text-decoration:underline;
+}
+
+/* Parte superior del footer */
+.footer-top{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  padding:40px;
+  gap:20px;
+}
+
+.footer-section{
+  flex:1 1 250px;
+}
+
+/* Mensaje / suscripción */
+.mensaje form{
+  display:flex;
+  margin-bottom:10px;
+}
+
+.mensaje input[type="email"]{
+  flex:1;
+  padding:10px;
+  border:none;
+  border-radius:5px 0 0 5px;
+  outline:none;
+}
+
+.mensaje button{
+  padding:10px 15px;
+  border:none;
+  background:#f9a826;
+  border-radius:0 5px 5px 0;
+  cursor:pointer;
+  color:#1e3d59;
+  font-weight:bold;
+}
+
+/* Redes sociales */
+.redes .iconos{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+/* Menú del footer */
+.menu-footer ul{
+  list-style:none;
+  padding:0;
+}
+
+.menu-footer ul li{
+  margin-bottom:8px;
+}
+
+/* Footer inferior */
+.footer-bottom{
+  background:#14606c;
+  text-align:center;
+  padding:15px;
+  font-size:14px;
+}
+
+/* Responsive */
+@media(max-width:800px){
+  .footer-top{
+    flex-direction:column;
+    text-align:center;
+  }
+  .mensaje form{
+    flex-direction:column;
+  }
+  .mensaje input[type="email"], .mensaje button{
+    width:100%;
+    margin:5px 0;
+  }
+}
